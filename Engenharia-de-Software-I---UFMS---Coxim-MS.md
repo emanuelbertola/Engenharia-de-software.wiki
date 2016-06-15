@@ -5,7 +5,8 @@ Professor: José Alves Sousa
 Sumário
 
 RedMine
-Git
+
+[https://github.com/emanuelbertola/Resumos/blob/master/Git](https://github.com/emanuelbertola/Resumos/blob/master/Git)
 
 Documentação de um Programa
 Funcionalidades
