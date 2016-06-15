@@ -4,20 +4,13 @@ Professor: José Alves Sousa
 
 Sumário
 
-RedMine
+[Readmine](https://github.com/emanuelbertola/Resumos/blob/master/ReadMine)
 
 [Git](https://github.com/emanuelbertola/Resumos/blob/master/Git)
 
-Documentação de um Programa
-Funcionalidades
-Funcionalidades nao Usual
-Sites Das Tecnologias Abordadas
-
-RedMine
-Git
-Documentação
 
 Todos Temas abordados em Engenharia I.
+
 Licença
 
 UFMS-Coxim/MS
