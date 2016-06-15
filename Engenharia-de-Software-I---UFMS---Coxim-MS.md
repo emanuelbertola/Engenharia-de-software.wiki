@@ -7,6 +7,7 @@ Sumário
 RedMine
 
 [Git](https://github.com/emanuelbertola/Resumos/blob/master/Git)
+
 Documentação de um Programa
 Funcionalidades
 Funcionalidades nao Usual
